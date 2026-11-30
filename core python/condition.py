@@ -53,6 +53,7 @@
 # else:
 #     print("innvaild syntax")
 
+<<<<<<< HEAD
 # a = int(input("enter your a number  :"))
 # op =input("op is  +,-,/,* :")
 
@@ -78,3 +79,21 @@ for a in range (1,100):
     else :
         print("odd number")
     print(a)
+=======
+a = int(input("enter your a number  :"))
+op =input("op is  +,-,/,* :")
+b = int(input("enter your b number :"))
+
+match op:
+    case "+":
+        print("additional number is this :",a+b)
+    case "-":
+        print("sub number is this :",a-b)
+    case "*":
+        print("multi number is this :", a*b)
+    case "/":
+        print("division number is this",a/b)
+    case _:
+        print("invaild number :")
+    
+>>>>>>> d422072214bbdcd78dc7cdcd8521df45fe3a65f4
